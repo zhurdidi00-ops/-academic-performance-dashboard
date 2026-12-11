@@ -1,6 +1,6 @@
 # -academic-performance-dashboard
 Academic performance analysis and interactive dashboard built with Power BI.
-Academic Performance Dashboard – Power BI
+
 
 Project Overview
 
