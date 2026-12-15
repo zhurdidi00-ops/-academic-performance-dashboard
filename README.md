@@ -70,7 +70,7 @@ Dashboard Screenshots
 
 ### 5. Monthly Grade Trends
 
-![images/MoM%AG_Details](images/MoM%25_AG_Details.png)
+![Monthly Grade Trends](images/MoM%25%26AG_Details.png)
 
 
 Key Insights
