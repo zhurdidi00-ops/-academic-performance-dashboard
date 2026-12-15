@@ -52,8 +52,26 @@ Key Features
 * Interactive filters and slicers.
 
 Dashboard Screenshots
+### 1. Academic Performance Overview
 
-Screenshots of all four dashboard pages are available in the images folder.
+![Academic Performance Overview](images/Academic%20Performance%20Overview.png)
+
+### 2. Class Performance Analysis
+
+![Class Performance](images/Class%20Performance.png)
+
+### 3. Class and Student Performance Details
+
+![Class Details](images/Class%20Details.png)
+
+### 4. Analytics & Time Intelligence
+
+![Analytics and Time Intelligence](images/Analytics%26Time%20Intelligence.png)
+
+### 5. Monthly Grade Trends
+
+![Monthly Grade Trends](images/MoM%25_AG_Details.png)
+
 
 Key Insights
 
