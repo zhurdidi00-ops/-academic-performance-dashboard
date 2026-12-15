@@ -1,64 +1,64 @@
-# -academic-performance-dashboard
-Academic performance analysis and interactive dashboard built with Power BI.
+Academic Performance Dashboard
 
+Academic performance analysis and interactive dashboard built with Microsoft Power BI.
 
 Project Overview
 
-This project focuses on analysing student academic performance using Microsoft Power BI. The dashboard provides insights into grades, subject performance and academic trends over time.
+This project focuses on analysing student academic performance using Microsoft Power BI. The dashboard provides insights into grades, class performance, subject results and academic trends over time.
 
-Objectives
+Project Objectives
 
 * Analyse overall student academic performance.
 * Track average grades over time.
-* Compare performance across different subjects.
+* Compare performance across different subjects and classes.
 * Identify changes in academic results.
-* Create interactive visualisations to support data-driven insights.
+* Analyse negative grades and performance patterns.
+* Explore historical trends and forecasting.
 
 Tools & Technologies
 
 * Microsoft Power BI
 * Power Query
 * DAX
-* Data Visualisation
+* Data Modelling
+* Data Visualization
+
+Dashboard Pages
+
+1. Academic Performance Overview
+
+Provides an overview of key academic KPIs, average grades by class and grade trends over time.
+
+2. Class Performance Analysis
+
+Explores class-level performance, grade distribution and comparisons across academic years and departments.
+
+3. Class and Student Performance Details
+
+Provides detailed insights into individual student performance across different assessment types.
+
+4. Analytics & Time Intelligence
+
+Focuses on time-based analysis, monthly grade changes, historical trends and forecasting.
 
 Key Features
 
-* KPI cards displaying key academic performance metrics.
-* Average Grade analysis.
-* Year-to-Date (YTD) calculations.
-* Grade performance by subject.
-* Monthly grade change analysis.
-* Interactive charts and data filtering.
+* Interactive dashboard with multiple pages.
+* KPI cards and performance indicators.
+* DAX measures for academic performance analysis.
+* Year-to-date (YTD) calculations.
+* Month-over-month (MoM) analysis.
+* Time intelligence and forecasting.
+* Interactive filters and slicers.
 
-DAX & Data Analysis
+Dashboard Screenshots
 
-Created DAX measures to calculate:
+Screenshots of all four dashboard pages are available in the images folder.
 
-* Average Grade
-* Average Grade YTD
-* Exam Average Grade
-* Homework Average Grade
-* Project Average Grade
-* Negative Grades Count
-* Negative Grades Percentage
+Key Insights
 
-Dashboard Visualisations
-
-* Average Grade by Date
-* YTD Performance Comparison
-* Grade by Subject
-* Monthly Grade Change
-
-What I Learned
-
-* Data transformation using Power Query.
-* Creating calculated measures using DAX.
-* Designing interactive Power BI dashboards.
-* Analysing trends and performance indicators.
-* Presenting data through clear visualisations.
+The dashboard enables users to explore academic performance, identify trends, compare results across classes and understand changes in student outcomes over time.
 
 Author
 
-Diana Zhur
-
-Aspiring Data Analyst | SQL | Power BI | Excel
+Data Analytics Portfolio Project
